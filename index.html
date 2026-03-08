@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Halaman Profil Pribadi">
+    <meta name="keywords" content="profil, biodata, about me">
+    <meta name="author" content="Tryas Sapta Nugraha">
+    <title>Profil Saya - Biodata Lengkap</title>
+
+    <!-- Hubungkan ke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <nav>
+    <div class="nav-name">TRYAS SAPTA NUGRAHA</div>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <!-- Tombol Dark Mode -->
+    <button class="dark-mode-toggle" id="theme-icon">☾</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h1>BIODATA PRIBADI</h1>
+    <hr>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-container">
+    <div class="about-text">
+        <h2>Tentang Saya</h2>
+        <p>
+            Halo! Perkenalkan nama saya <strong>Tryas Sapta Nugraha</strong>.
+            Saya lahir di Tangerang pada tanggal <strong>4 Februari 2006</strong>.
+            Saat ini saya sedang berkuliah di
+            <strong>Universitas Muhammadiyah Sumatera Utara</strong>
+            program studi <strong>Sistem Informasi</strong>.
+        </p>
+        <p>
+            Saya memiliki ketertarikan dalam bidang teknologi, terutama
+            web development dan artificial intelligence.
+        </p>
+    </div>
+    <div class="about-image">
+        <img src="./fotoprofil.jpg" alt="Foto Profil">
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+        <div class="portfolio-card">
+            <img src="./apps.jpg" alt="Website Perpustakaan" class="portfolio-img">
+            <h3>Website Perpustakaan</h3>
+            <p>Aplikasi perpustakaan sederhana menggunakan HTML, CSS, dan JavaScript dengan sistem manajemen buku dan login user.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>
+            <strong>Programming Languages</strong>
+            <p>HTML, CSS, JavaScript, Python, Java</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 90%;"></div>
+            </div>
+        </li>
+        <li>
+            <strong>Frameworks</strong>
+            <p>React, Node.js, Express</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 80%;"></div>
+            </div>
+        </li>
+        <li>
+            <strong>Database</strong>
+            <p>MySQL, PostgreSQL</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 75%;"></div>
+            </div>
+        </li>
+        <li>
+            <strong>Tools</strong>
+            <p>Git, VS Code, Linux</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 85%;"></div>
+            </div>
+        </li>
+        <li>
+            <strong>Languages</strong>
+            <p>Indonesia (Native), English (Advanced)</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 90%;"></div>
+            </div>
+        </li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form class="contact-form">
+        <div class="input-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+        </div>
+
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+        </div>
+
+        <div class="input-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+        </div>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+
+    <ul>
+        <li>Email: <a href="mailto:tryassapta04@gmail.com">tryassapta04@gmail.com</a></li>
+        <li>Telepon: <a href="tel:+6285977586033">+62 859-7758-6033</a></li>
+        <li>GitHub: <a href="https://github.com/tryassapta" target="_blank">github.com/tryassapta</a></li>
+        <li>Instagram: <a href="https://www.instagram.com/tryaspta" target="_blank">tryassapta</a></li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    &copy; 2026 Tryas Sapta Nugraha. All rights reserved.
+</footer>
+
+<!-- Hubungkan ke JS -->
+<script src="script.js"></script>
+</body>
+</html>
